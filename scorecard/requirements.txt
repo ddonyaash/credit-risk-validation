@@ -1,0 +1,16 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+lightgbm>=4.3
+optuna>=3.6
+shap>=0.45
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1
+umap-learn>=0.5
+hdbscan>=0.8
+jupyter>=1.0
+nbconvert>=7.16
+ipykernel>=6.29
