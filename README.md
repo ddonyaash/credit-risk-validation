@@ -46,7 +46,7 @@ cd test_task_1 && pip install -r requirements.txt
 ## Итоговая модель
 
 $$
-\mathrm{logit}(DR_{t}) = -2.719 - 0.0170 \cdot \mathrm{GDD\_Min\_R}^{yoy}_{t+2} - 0.0060 \cdot \mathrm{imp}^{yoy}_{t+3}
+\mathrm{logit}(DR_{t}) = -2.719 - 0.0170 \cdot \mathrm{GDDMinR}^{yoy}_{t+2} - 0.0060 \cdot \mathrm{imp}^{yoy}_{t+3}
 $$
 
 | Переменная              | Коэффициент | HAC std.err | p-value |
